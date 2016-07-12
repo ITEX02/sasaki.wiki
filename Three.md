@@ -12,3 +12,4 @@
 3. grape
 
 ![hogehoge](images/hogehoge.png "hogehoge?")
+![hogehoge2](https://github.com/ITEX02/sasaki/wiki/images/hogehoge.png)
