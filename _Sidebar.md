@@ -1,4 +1,4 @@
-[実家のような安心感](Home)  
-[人生まだまだこれからだ！](Second)  
-[山あり谷あり](Three)  
-[そろそろ疲れた](four)  
+[[Home]]  
+[[Second]]  
+[[Three]]  
+[[four]]  
