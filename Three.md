@@ -11,4 +11,4 @@
 2. Apple
 3. grape
 
-[hogehoge](image/hogehoge.png "hogehoge?")
+![hogehoge](images/hogehoge.png "hogehoge?")
